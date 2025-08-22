@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body{
+  overflow: hidden;
+  box-sizing: border-box;
+}
